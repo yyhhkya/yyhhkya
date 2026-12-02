@@ -11,29 +11,29 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:wakapi-->
-![Code Time](http://img.shields.io/badge/Code%20Time-144%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-150%20hrs%2014%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-445.27%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-445.90%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 153.9 kB Used in GitHub's Storage 
+> 📦 155.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,718 Contributions in the Year 2026
+> 🏆 1,725 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 23 Public Repositories 
  > 
-> 🔑 14 Private Repositories 
+> 🔑 15 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                540 commits         ██████░░░░░░░░░░░░░░░░░░░   23.19 % 
-🌆 Daytime                740 commits         ████████░░░░░░░░░░░░░░░░░   31.77 % 
-🌃 Evening                693 commits         ███████░░░░░░░░░░░░░░░░░░   29.76 % 
-🌙 Night                  356 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.29 % 
+🌞 Morning                540 commits         ██████░░░░░░░░░░░░░░░░░░░   23.13 % 
+🌆 Daytime                741 commits         ████████░░░░░░░░░░░░░░░░░   31.73 % 
+🌃 Evening                694 commits         ███████░░░░░░░░░░░░░░░░░░   29.72 % 
+🌙 Night                  360 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
 ```
 
 
@@ -43,32 +43,32 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 8 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   29.36 % 
-Javascript               7 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   24.10 % 
-Typescript               5 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
-Python                   3 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
-TSX                      2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
+Markdown                 9 hrs 32 mins       ████████░░░░░░░░░░░░░░░░░   32.23 % 
+Javascript               7 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.14 % 
+Typescript               7 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   25.39 % 
+TSX                      2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+CSS                      1 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
 
 🐱‍💻 Projects: 
-Slowfire                 14 hrs 55 mins      ████████████░░░░░░░░░░░░░   49.63 % 
-DVI精通助手-同步包              6 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   22.73 % 
-bili-redpacket-web       4 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.64 % 
-DVI_Mastery_Helper       1 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
-GiftTracker              1 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
+Slowfire                 18 hrs 21 mins      ████████████████░░░░░░░░░   62.02 % 
+DVI精通助手-同步包              6 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   23.09 % 
+DVI_Mastery_Helper       2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
+bili-redpacket-web       1 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+bili-danmaku-capture     0 hrs 23 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               14 repos            ████████████░░░░░░░░░░░░░   48.28 % 
-Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Svelte                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
-Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+TypeScript               14 repos            ████████████░░░░░░░░░░░░░   46.67 % 
+Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
+JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Svelte                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
 ```
 
 
 
 
- Last Updated on 01/12/2026 06:39:09 UTC
+ Last Updated on 02/12/2026 13:46:28 UTC
 <!--END_SECTION:wakapi-->
