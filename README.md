@@ -11,15 +11,15 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:wakapi-->
-![Code Time](http://img.shields.io/badge/Code%20Time-150%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-155%20hrs%2026%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-445.90%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-445.91%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 155.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,725 Contributions in the Year 2026
+> 🏆 1,727 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,10 +30,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                540 commits         ██████░░░░░░░░░░░░░░░░░░░   23.13 % 
-🌆 Daytime                741 commits         ████████░░░░░░░░░░░░░░░░░   31.73 % 
-🌃 Evening                694 commits         ███████░░░░░░░░░░░░░░░░░░   29.72 % 
-🌙 Night                  360 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
+🌞 Morning                540 commits         ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
+🌆 Daytime                741 commits         ████████░░░░░░░░░░░░░░░░░   31.71 % 
+🌃 Evening                695 commits         ███████░░░░░░░░░░░░░░░░░░   29.74 % 
+🌙 Night                  361 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
 ```
 
 
@@ -43,18 +43,18 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 9 hrs 32 mins       ████████░░░░░░░░░░░░░░░░░   32.23 % 
-Javascript               7 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   26.14 % 
-Typescript               7 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   25.39 % 
-TSX                      2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
-CSS                      1 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
+Markdown                 10 hrs 57 mins      ████████░░░░░░░░░░░░░░░░░   32.78 % 
+Typescript               10 hrs 4 mins       ████████░░░░░░░░░░░░░░░░░   30.14 % 
+Javascript               6 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
+TSX                      2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
+CSS                      1 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
 
 🐱‍💻 Projects: 
-Slowfire                 18 hrs 21 mins      ████████████████░░░░░░░░░   62.02 % 
-DVI精通助手-同步包              6 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   23.09 % 
-DVI_Mastery_Helper       2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
-bili-redpacket-web       1 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
-bili-danmaku-capture     0 hrs 23 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+Slowfire                 18 hrs 21 mins      ██████████████░░░░░░░░░░░   54.90 % 
+bili-redpacket-web       7 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   21.07 % 
+DVI精通助手-同步包              5 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
+DVI_Mastery_Helper       2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
+bili-danmaku-capture     0 hrs 23 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -70,5 +70,5 @@ Go                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 13:46:28 UTC
+ Last Updated on 03/12/2026 18:01:18 UTC
 <!--END_SECTION:wakapi-->
