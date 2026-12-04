@@ -11,7 +11,7 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:wakapi-->
-![Code Time](http://img.shields.io/badge/Code%20Time-155%20hrs%2026%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-157%20hrs%2053%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-445.91%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -19,7 +19,7 @@
 
 > 📦 155.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,727 Contributions in the Year 2026
+> 🏆 1,728 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,10 +30,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                540 commits         ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
-🌆 Daytime                741 commits         ████████░░░░░░░░░░░░░░░░░   31.71 % 
-🌃 Evening                695 commits         ███████░░░░░░░░░░░░░░░░░░   29.74 % 
-🌙 Night                  361 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
+🌞 Morning                540 commits         ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
+🌆 Daytime                741 commits         ████████░░░░░░░░░░░░░░░░░   31.69 % 
+🌃 Evening                695 commits         ███████░░░░░░░░░░░░░░░░░░   29.73 % 
+🌙 Night                  362 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
 ```
 
 
@@ -43,18 +43,17 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 10 hrs 57 mins      ████████░░░░░░░░░░░░░░░░░   32.78 % 
-Typescript               10 hrs 4 mins       ████████░░░░░░░░░░░░░░░░░   30.14 % 
-Javascript               6 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
-TSX                      2 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
-CSS                      1 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+Markdown                 11 hrs 9 mins       █████████░░░░░░░░░░░░░░░░   36.23 % 
+Typescript               10 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   35.30 % 
+Javascript               3 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
+TSX                      2 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
+CSS                      1 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
 
 🐱‍💻 Projects: 
-Slowfire                 18 hrs 21 mins      ██████████████░░░░░░░░░░░   54.90 % 
-bili-redpacket-web       7 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   21.07 % 
-DVI精通助手-同步包              5 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
-DVI_Mastery_Helper       2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
-bili-danmaku-capture     0 hrs 23 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+Slowfire                 18 hrs 21 mins      ███████████████░░░░░░░░░░   59.66 % 
+bili-redpacket-web       9 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   29.44 % 
+DVI_Mastery_Helper       2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
+DVI精通助手-同步包              1 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -70,5 +69,5 @@ Go                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 18:01:18 UTC
+ Last Updated on 04/12/2026 23:07:12 UTC
 <!--END_SECTION:wakapi-->
