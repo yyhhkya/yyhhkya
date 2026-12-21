@@ -11,7 +11,7 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:wakapi-->
-![Code Time](http://img.shields.io/badge/Code%20Time-157%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-158%20hrs%2015%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-445.93%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -19,7 +19,7 @@
 
 > 📦 155.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,746 Contributions in the Year 2026
+> 🏆 1,748 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,10 +30,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                545 commits         ██████░░░░░░░░░░░░░░░░░░░   23.13 % 
-🌆 Daytime                749 commits         ████████░░░░░░░░░░░░░░░░░   31.79 % 
-🌃 Evening                697 commits         ███████░░░░░░░░░░░░░░░░░░   29.58 % 
-🌙 Night                  365 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
+🌞 Morning                545 commits         ██████░░░░░░░░░░░░░░░░░░░   23.12 % 
+🌆 Daytime                749 commits         ████████░░░░░░░░░░░░░░░░░   31.78 % 
+🌃 Evening                697 commits         ███████░░░░░░░░░░░░░░░░░░   29.57 % 
+🌙 Night                  366 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
 ```
 
 
@@ -43,24 +43,28 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Typescript               0 hrs 11 mins       ██████████████░░░░░░░░░░░   56.00 % 
+Markdown                 0 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   20.97 % 
+Javascript               0 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.85 % 
+Svelte                   0 hrs 1 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+bili-redpacket-web       0 hrs 18 mins       ███████████████████████░░   90.71 % 
+bilibili-API-collect     0 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               14 repos            ████████████░░░░░░░░░░░░░   46.67 % 
-Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
-JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
-Svelte                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
-Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
+TypeScript               14 repos            ███████████░░░░░░░░░░░░░░   45.16 % 
+Python                   5 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
+Svelte                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
+Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
 ```
 
 
 
 
- Last Updated on 20/12/2026 19:55:30 UTC
+ Last Updated on 21/12/2026 22:56:48 UTC
 <!--END_SECTION:wakapi-->
