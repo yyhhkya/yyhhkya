@@ -19,7 +19,7 @@
 
 > 📦 155.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,756 Contributions in the Year 2026
+> 🏆 1,757 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,10 +30,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                546 commits         ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
-🌆 Daytime                749 commits         ████████░░░░░░░░░░░░░░░░░   31.68 % 
-🌃 Evening                697 commits         ███████░░░░░░░░░░░░░░░░░░   29.48 % 
-🌙 Night                  372 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
+🌞 Morning                546 commits         ██████░░░░░░░░░░░░░░░░░░░   23.09 % 
+🌆 Daytime                749 commits         ████████░░░░░░░░░░░░░░░░░   31.67 % 
+🌃 Evening                697 commits         ███████░░░░░░░░░░░░░░░░░░   29.47 % 
+🌙 Night                  373 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
 ```
 
 
@@ -43,18 +43,17 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Typescript               1 hrs 57 mins       ███████░░░░░░░░░░░░░░░░░░   26.06 % 
-Markdown                 1 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
-Javascript               1 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
-Python                   0 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-Text                     0 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+Typescript               1 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   26.73 % 
+Markdown                 1 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
+Javascript               1 hrs 0 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
+Python                   0 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Svelte                   0 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
 
 🐱‍💻 Projects: 
-bili-redpacket-web       4 hrs 39 mins       ███████████████░░░░░░░░░░   61.97 % 
-MBB                      1 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
-research                 1 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-xhs-redpacket            0 hrs 9 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
-bilibili-API-collect     0 hrs 2 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+bili-redpacket-web       3 hrs 46 mins       ██████████████░░░░░░░░░░░   57.12 % 
+MBB                      1 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   23.91 % 
+research                 1 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+xhs-redpacket            0 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -70,5 +69,5 @@ Go                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 20:32:20 UTC
+ Last Updated on 29/12/2026 00:36:31 UTC
 <!--END_SECTION:wakapi-->
