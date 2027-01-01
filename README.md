@@ -11,15 +11,15 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:wakapi-->
-![Code Time](http://img.shields.io/badge/Code%20Time-182%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-184%20hrs%2019%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-527.77%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-531.43%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 156.9 kB Used in GitHub's Storage 
+> 📦 157.2 kB Used in GitHub's Storage 
  > 
-> 🏆 1,870 Contributions in the Year 2026
+> 🏆 40 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,10 +30,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                555 commits         ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
-🌆 Daytime                782 commits         ████████░░░░░░░░░░░░░░░░░   31.27 % 
-🌃 Evening                753 commits         ████████░░░░░░░░░░░░░░░░░   30.11 % 
-🌙 Night                  411 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
+🌞 Morning                555 commits         ██████░░░░░░░░░░░░░░░░░░░   22.03 % 
+🌆 Daytime                788 commits         ████████░░░░░░░░░░░░░░░░░   31.28 % 
+🌃 Evening                756 commits         ████████░░░░░░░░░░░░░░░░░   30.01 % 
+🌙 Night                  420 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
 ```
 
 
@@ -43,15 +43,14 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 6 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   32.03 % 
-Typescript               5 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   26.05 % 
-Svelte                   2 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-Javascript               2 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-Unknown                  1 hrs 34 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
+Markdown                 7 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   32.96 % 
+Typescript               5 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   25.46 % 
+Svelte                   2 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
+Javascript               2 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Unknown                  1 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
 
 🐱‍💻 Projects: 
-bili-redpacket-web       20 hrs 8 mins       █████████████████████████   99.91 % 
-MBB                      0 hrs 1 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+bili-redpacket-web       22 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -67,5 +66,5 @@ Go                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 21:49:36 UTC
+ Last Updated on 01/01/2027 22:04:52 UTC
 <!--END_SECTION:wakapi-->
